@@ -1,0 +1,154 @@
+2025-10-12T08:06:02+00:00 DEBUG #9846 - [New Request] POST /index.php
+2025-10-12T08:06:02+00:00 DEBUG #9846 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:06:02+00:00 DEBUG #8096 - [New Request] POST /index.php
+2025-10-12T08:06:02+00:00 DEBUG #8096 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:06:02+00:00 ERROR #9846 - Failed to delete webhooks: [Error] Not Found
+2025-10-12T08:06:02+00:00 ERROR #8096 - Failed to delete webhooks: [Error] Not Found
+2025-10-12T08:06:02+00:00 INFO #9846 - Webhooks deleted.
+2025-10-12T08:06:02+00:00 INFO #8096 - Webhooks deleted.
+2025-10-12T08:06:03+00:00 DEBUG #8096 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost:8080\/index.php?rest_route=\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:06:03+00:00 DEBUG #9846 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/localhost:8080\/index.php?rest_route=\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:06:03+00:00 ERROR #8096 - Failed to subscribe webhooks: [Error] Not Found
+2025-10-12T08:06:03+00:00 ERROR #9846 - Failed to subscribe webhooks: [Error] Not Found
+2025-10-12T08:08:58+00:00 DEBUG #7213 - [New Request] GET /wp-admin/admin.php
+2025-10-12T08:08:58+00:00 DEBUG #7213 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:08:58+00:00 WARNING #7213 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2025-10-12T08:08:59+00:00 DEBUG #4504 - [New Request] GET /index.php
+2025-10-12T08:08:59+00:00 DEBUG #4504 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:09:30+00:00 DEBUG #8640 - [New Request] POST /index.php
+2025-10-12T08:09:30+00:00 INFO #8640 - Generating onboarding URL for: production-express_checkout-
+2025-10-12T08:09:31+00:00 DEBUG #8640 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/localhost:8080\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiI3Y2EwMjQ5ZmI3YjQ0YjcwNWJkMzczMzYwNWI0ZWYxMyJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: 0e9bcc1684780
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+2025-10-12T08:09:41+00:00 DEBUG #9841 - [New Request] POST /index.php
+2025-10-12T08:09:41+00:00 DEBUG #3796 - [New Request] POST /index.php
+2025-10-12T08:09:41+00:00 DEBUG #9841 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:09:41+00:00 DEBUG #3796 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:09:41+00:00 INFO #9841 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:09:41+00:00 INFO #3796 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:17:22+00:00 DEBUG #2627 - [New Request] GET /index.php
+2025-10-12T08:17:22+00:00 DEBUG #2627 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:17:22+00:00 DEBUG #6121 - [New Request] POST /index.php
+2025-10-12T08:17:22+00:00 DEBUG #6121 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:17:22+00:00 INFO #6121 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:17:25+00:00 DEBUG #9722 - [New Request] POST /index.php
+2025-10-12T08:17:25+00:00 DEBUG #5192 - [New Request] POST /index.php
+2025-10-12T08:17:25+00:00 DEBUG #9722 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:17:25+00:00 DEBUG #5192 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:17:25+00:00 INFO #9722 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:17:25+00:00 INFO #5192 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:22:00+00:00 DEBUG #1416 - [New Request] GET /index.php
+2025-10-12T08:22:00+00:00 DEBUG #1416 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T08:22:00+00:00 DEBUG #5405 - [New Request] POST /index.php
+2025-10-12T08:22:00+00:00 DEBUG #5405 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:22:00+00:00 INFO #5405 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:22:02+00:00 DEBUG #7210 - [New Request] POST /index.php
+2025-10-12T08:22:02+00:00 DEBUG #7210 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:22:02+00:00 INFO #7210 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T08:22:02+00:00 DEBUG #9778 - [New Request] POST /index.php
+2025-10-12T08:22:02+00:00 DEBUG #9778 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T08:22:02+00:00 INFO #9778 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T12:54:25+00:00 DEBUG #2250 - [New Request] GET /wp-admin/admin.php
+2025-10-12T12:54:25+00:00 DEBUG #2250 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T12:54:25+00:00 WARNING #2250 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2025-10-12T12:54:28+00:00 DEBUG #5151 - [New Request] GET /index.php
+2025-10-12T12:54:28+00:00 DEBUG #5151 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T12:54:28+00:00 DEBUG #9420 - [New Request] POST /index.php
+2025-10-12T12:54:28+00:00 DEBUG #9420 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T12:54:28+00:00 INFO #9420 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T13:19:30+00:00 DEBUG #5431 - [New Request] GET /index.php
+2025-10-12T13:19:30+00:00 DEBUG #5431 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2025-10-12T13:19:31+00:00 DEBUG #6348 - [New Request] POST /index.php
+2025-10-12T13:19:31+00:00 DEBUG #6348 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T13:19:31+00:00 INFO #6348 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T13:19:32+00:00 DEBUG #8503 - [New Request] POST /index.php
+2025-10-12T13:19:32+00:00 DEBUG #1509 - [New Request] POST /index.php
+2025-10-12T13:19:32+00:00 DEBUG #8503 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T13:19:32+00:00 DEBUG #1509 - Loaded onboarding URL from cache: production-express_checkout-
+2025-10-12T13:19:32+00:00 INFO #8503 - Using cached onboarding URL for: production-express_checkout-
+2025-10-12T13:19:32+00:00 INFO #1509 - Using cached onboarding URL for: production-express_checkout-
